@@ -1,0 +1,72 @@
+{
+  "defaultRecipe": "analyze",
+  "recipes": [
+    {
+      "name": "analyze",
+      "description": "Generate PDFCommander analysis files only.",
+      "arguments": [
+        "-o"
+      ],
+      "producesPdf": false
+    },
+    {
+      "name": "smallest-image",
+      "description": "Delete the smallest image drawing instruction on each page.",
+      "arguments": [
+        "-x"
+      ],
+      "producesPdf": true
+    },
+    {
+      "name": "annotations",
+      "description": "Delete annotations and hyperlinks.",
+      "arguments": [
+        "-a"
+      ],
+      "producesPdf": true
+    },
+    {
+      "name": "artifact-marked-content",
+      "description": "Delete BDC/BMC drawing or Artifact marked-content watermarks.",
+      "arguments": [
+        "-d"
+      ],
+      "producesPdf": true
+    },
+    {
+      "name": "qQ-drawing-test",
+      "description": "Delete drawing watermark between q/Q operators. Test-only; nested structures are not supported by PDFCommander.",
+      "arguments": [
+        "-q"
+      ],
+      "producesPdf": true
+    },
+    {
+      "name": "form-xobject-wildcard",
+      "description": "Delete common /Fm* form XObject drawing instructions.",
+      "arguments": [
+        "-t",
+        "/Fm* Do"
+      ],
+      "producesPdf": true
+    },
+    {
+      "name": "image-xobject-all",
+      "description": "Delete all /Im* image XObject drawing instructions. Review carefully; this can remove real images.",
+      "arguments": [
+        "-t",
+        "/Im* Do"
+      ],
+      "producesPdf": true
+    },
+    {
+      "name": "smallest-image-and-annotations",
+      "description": "Delete smallest image drawing instruction and annotations.",
+      "arguments": [
+        "-x",
+        "-a"
+      ],
+      "producesPdf": true
+    }
+  ]
+}
